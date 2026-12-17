@@ -7,6 +7,7 @@
 ### 🎁 免费资源
 
 - [🎮 Kenney](https://kenney.nl/) - 提供大量免费的2D游戏素材，包括角色、场景、UI等
+- [🧩 PixLab24（像素实验室）](https://pixlab24.com/) - 免费注册后可下载2D像素素材、角色、UI、背景和地图；使用前仍需逐个确认素材授权
 - [🎨 OpenGameArt](https://opengameart.org/) - 开源游戏素材网站，提供各类2D/3D素材
 - [🎯 Itch.io Game Assets](https://itch.io/game-assets/free) - 大量免费游戏素材，包括精灵图、背景等
 - [🎭 Game Art 2D](https://www.gameart2d.com/freebies.html) - 提供免费的2D游戏角色和场景素材
